@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MoneyHer | Author</title>
+<title>MoneyHer | Author & Artist</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
 
@@ -22,6 +22,7 @@ color:white;
 line-height:1.6;
 }
 
+/* HEADER */
 header{
 display:flex;
 justify-content:space-between;
@@ -50,6 +51,7 @@ nav a:hover{
 opacity:1;
 }
 
+/* HERO */
 .hero{
 display:flex;
 flex-wrap:wrap;
@@ -98,6 +100,12 @@ border-radius:8px;
 cursor:pointer;
 text-decoration:none;
 font-weight:500;
+transition:.2s;
+}
+
+.btn:hover{
+transform:translateY(-2px);
+opacity:.9;
 }
 
 .buy{
@@ -110,6 +118,7 @@ background:#ffd166;
 color:black;
 }
 
+/* SECTIONS */
 .section{
 padding:80px 8%;
 text-align:center;
@@ -121,6 +130,29 @@ font-size:32px;
 margin-bottom:30px;
 }
 
+/* MUSIC SECTION */
+.music-links{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:20px;
+margin-top:20px;
+}
+
+.music-links a{
+padding:14px 20px;
+border-radius:8px;
+background:#1a1a22;
+text-decoration:none;
+color:white;
+transition:.2s;
+}
+
+.music-links a:hover{
+background:#2a2a35;
+}
+
+/* CONTACT */
 .contact-form{
 max-width:500px;
 margin:auto;
@@ -146,6 +178,7 @@ color:black;
 font-weight:500;
 }
 
+/* FOOTER */
 footer{
 text-align:center;
 padding:30px;
@@ -153,6 +186,7 @@ opacity:.6;
 font-size:14px;
 }
 
+/* MOBILE */
 @media(max-width:800px){
 
 .hero{
@@ -172,18 +206,18 @@ font-size:34px;
 <body>
 
 <header>
-
 <div class="logo">MoneyHer</div>
 
 <nav>
 <a href="#">Home</a>
-<a href="#book">Book</a>
-<a href="#contact">Write</a>
+<a href="#book">Books</a>
+<a href="#music">Music</a>
+<a href="#contact">Contact</a>
 </nav>
-
 </header>
 
 
+<!-- BOOK SECTION -->
 <section class="hero" id="book">
 
 <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794" class="book-cover">
@@ -200,19 +234,9 @@ A family survives a catastrophic attack, but something far more mysterious begin
 <div class="price">$9.99</div>
 
 <div class="buttons">
-
-<a class="btn buy" href="#" target="_blank">
-Buy Book
-</a>
-
-<a class="btn buy" href="#" target="_blank">
-Amazon
-</a>
-
-<a class="btn coffee" href="https://buymeacoffee.com/" target="_blank">
-Support the Author
-</a>
-
+<a class="btn buy" href="#">📖 Buy Book</a>
+<a class="btn buy" href="#">🛒 Amazon</a>
+<a class="btn coffee" href="https://buymeacoffee.com/" target="_blank">☕ Support</a>
 </div>
 
 </div>
@@ -220,41 +244,71 @@ Support the Author
 </section>
 
 
+<!-- ABOUT -->
 <section class="section">
-
-<h2>About the Author</h2>
+<h2>About</h2>
 
 <p style="max-width:650px;margin:auto;opacity:.85;">
-MoneyHer writes dark thrillers, psychological fiction and intense survival stories.
-Stories where fate bends, death hesitates, and ordinary people face extraordinary danger.
+<strong>Manohar Naga</strong> (MoneyHer) creates dark thrillers, psychological stories, and emotionally intense music.  
+His work explores fear, survival, human psychology, and the unseen battles within the mind.  
+From suspense novels to expressive songs, everything revolves around one idea — making you *feel deeply*.
 </p>
 
 </section>
 
 
+<!-- MUSIC SECTION -->
+<section class="section" id="music">
+
+<h2>Music & Songs 🎧</h2>
+
+<p style="opacity:.8;">
+Explore my music, vote for tracks, and follow across platforms.
+</p>
+
+<div class="music-links">
+
+<a href="https://open.spotify.com/artist/6i77c93yJjOmeRt2HlYjT5?si=cR3rCKc3T5SDRMDfhRarKw" target="_blank">
+🎵 Spotify Artist Page
+</a>
+
+<a href="https://distrokid.com/spotlight/madancepop/vote/" target="_blank">
+🔥 Vote / Spotlight
+</a>
+
+<a href="https://distrokid.com/hyperfollow/madancepop/ma-dance-pop" target="_blank">
+🚀 All Streaming Links
+</a>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
 <section class="section" id="contact">
 
-<h2>Write to the Author</h2>
+<h2>Contact ✉️</h2>
 
 <form class="contact-form" onsubmit="sendMail(event)">
 
 <input type="text" placeholder="Your Name" required>
-
 <input type="email" placeholder="Your Email" required>
-
 <textarea placeholder="Message..." required></textarea>
 
 <button class="btn send">Send Message</button>
 
 </form>
 
+<p style="margin-top:20px;opacity:.7;">
+Or email directly: <strong>manoharnaga333@gmail.com</strong>
+</p>
+
 </section>
 
 
 <footer>
-
-© 2026 MoneyHer — Author
-
+© 2026 MoneyHer — Manohar Naga
 </footer>
 
 
@@ -268,7 +322,7 @@ let name=document.querySelectorAll("input")[0].value;
 let email=document.querySelectorAll("input")[1].value;
 let message=document.querySelector("textarea").value;
 
-let link="mailto:moneyher.official@gmail.com"
+let link="mailto:manoharnaga333@gmail.com"
 +"?subject=Message from "+name
 +"&body=Email: "+email+"%0D%0A%0D%0A"+message;
 
